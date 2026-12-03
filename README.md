@@ -14,6 +14,7 @@
 
 - `index.html` 包含页面和离线字体。
 - `assets/figures/` 包含网页使用的六张论文图。目录与网页一同解压，图版通过相对路径加载。
+- [项目维护说明](bioLab_readme.md) 记录了新增案例、离线验收、GitHub 发布及 Codex 接续的方法。
 
 如果以后用 GitHub Pages，可将 `index.html` 与 `assets/figures/` 放在发布根目录。第三方图版和内嵌字体沿用各自的许可。带有 NC 条款的图版用于本项目的非商业教学。
 
