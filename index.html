@@ -252,6 +252,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     .choose strong { display: block; font-size: 15px; }
     .choose small { display: block; color: var(--muted); margin-top: 2px; }
     .choose > span:last-child { font-size: 20px; color: var(--teal); }
+    .papers { border-top: 1px solid var(--line); }
+    .paper-list { display: grid; gap: 10px; margin: 0; padding-left: 1.4em; }
+    .paper-list a { color: var(--teal); font-weight: 730; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    .paper-list span { display: block; color: var(--muted); font-size: 13px; }
     footer { border-top: 1px solid var(--line); padding-block: 19px 24px; color: var(--muted); font-size: 13px; }
 
     @media (max-width: 820px) {
@@ -287,7 +291,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="wrap bar">
       <a class="brand" href="#top"><span class="mark" aria-hidden="true">⊕</span> 实验图解</a>
       <nav class="top-nav" aria-label="页面导航">
-        <a href="#learn">原理图解</a><a href="#choose">怎么选</a>
+        <a href="#learn">原理图解</a><a href="#choose">怎么选</a><a href="#papers">论文</a>
       </nav>
     </div>
   </header>
@@ -389,6 +393,16 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <button class="choose" type="button" data-index="4"><span><strong>溶液里某种蛋白有多少？</strong><small>ELISA</small></span><span aria-hidden="true">↗</span></button>
         <button class="choose" type="button" data-index="5"><span><strong>蛋白在细胞的什么位置？</strong><small>荧光显微镜</small></span><span aria-hidden="true">↗</span></button>
       </div>
+    </section>
+    <section id="papers" class="select papers" aria-labelledby="papers-title">
+      <div class="section-heading"><h2 id="papers-title">论文链接</h2><p>按技术和图号找原文。</p></div>
+      <ul class="paper-list">
+        <li><a id="paper-hou" href="https://doi.org/10.7150/thno.104713" target="_blank" rel="noopener">Hou 等 · NSUN2 与甲状腺癌</a><span>Theranostics · 2025 · PCR，Fig. 2N</span></li>
+        <li><a id="paper-hwang" href="https://doi.org/10.1038/s41467-021-21197-1" target="_blank" rel="noopener">Hwang 等 · L1 与 RNA m6A</a><span>Nature Communications · 2021 · 凝胶电泳，Fig. 5b</span></li>
+        <li><a id="paper-wang" href="https://doi.org/10.1093/toxres/tfae079" target="_blank" rel="noopener">Wang 等 · 足细胞中的 TTN-AS1</a><span>Toxicology Research · 2024 · RT-qPCR，Fig. 1A</span></li>
+        <li><a id="paper-zhang" href="https://doi.org/10.1093/nar/gkaf349" target="_blank" rel="noopener">Zhang 等 · METTL3 与细胞多能性</a><span>Nucleic Acids Research · 2025 · Western blot，Fig. 1B</span></li>
+        <li><a id="paper-yin" href="https://doi.org/10.1038/s41467-026-78920-z" target="_blank" rel="noopener">Yin 等 · PRMT6 与小鼠结肠炎</a><span>Nature Communications · 2026 · ELISA，Fig. 2i · 荧光显微镜，Fig. 2h</span></li>
+      </ul>
     </section>
   </main>
 
@@ -675,7 +689,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         "title": "用 PCR 确认甲状腺癌模型的基因型",
         "reference": "Hou 等 · Theranostics · 2025",
         "figure": "Fig. 2N · 本地 PDF 第 8 页",
-        "doi": "10.7150/thno.104713",
+        "sourceId": "paper-hou",
         "question": "这只小鼠的 DNA 在待检查位点上是哪种基因型？",
         "read": "找图 N 中标作 TPO 的小凝胶。右侧箭头标出 324 bp 和 130 bp。PCR 先产生可检查的片段，凝胶再把片段大小显示出来。",
         "takeaway": "这里用条带的有无和大小判断基因型。条带亮度不能直接用来比较基因表达。",
@@ -711,7 +725,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         "title": "用条带位置区分 158 bp 和 106 bp",
         "reference": "Hwang 等 · Nature Communications · 2021",
         "figure": "Fig. 5b · 本地 PDF 第 8 页",
-        "doi": "10.1038/s41467-021-21197-1",
+        "sourceId": "paper-hwang",
         "question": "扩增后，哪些泳道出现了预期大小的报告片段？",
         "read": "先用泳道 5 的 DNA 标尺定位，再看泳道 6–8。报告片段 L1 是 158 bp，GAPDH 是 106 bp。空载体对照泳道 6 没有可辨认的目标 L1 条带，GAPDH 条带仍可见。",
         "takeaway": "先看条带位置和对照，再判断是否出现了与预期大小一致的产物。",
@@ -756,7 +770,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         "title": "用 RT-qPCR 看足细胞里的 TTN-AS1",
         "reference": "Wang 等 · Toxicology Research · 2024",
         "figure": "Fig. 1A · 本地 PDF 第 4 页",
-        "doi": "10.1093/toxres/tfae079",
+        "sourceId": "paper-wang",
         "question": "高糖刺激后，MPC5 足细胞里的 TTN-AS1 RNA 相对表达有没有变化？",
         "read": "在图 1A 找 0 h 作为基线，再比较 12、24、36 h 三根柱。图的纵轴是 TTN-AS1 的相对表达，三个后续时间点的柱都高于 0 h。",
         "takeaway": "原图展示的是从 RT-qPCR 得到的相对表达结果。上方互动图的 Ct 是教学值，不能从这张柱图读出论文的 Ct。",
@@ -788,7 +802,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         "title": "用 Western blot 追踪 METTL3 蛋白",
         "reference": "Zhang 等 · Nucleic Acids Research · 2025",
         "figure": "Fig. 1B · 本地 PDF 第 8 页",
-        "doi": "10.1093/nar/gkaf349",
+        "sourceId": "paper-zhang",
         "question": "从 P0 到后续传代，细胞中的 METTL3 蛋白信号怎样变？",
         "read": "对齐原图 P0–P3 的泳道，先看最上方的 METTL3 行，再核对最下方的 β-ACTIN 上样对照。METTL3 在 P0 明显，后续减弱。",
         "takeaway": "比较前先核对同一泳道的上样对照。这里读的是蛋白信号，RNA 表达需要另外测量。",
@@ -836,7 +850,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         "title": "用 ELISA 比较小鼠血清中的 IL-1β",
         "reference": "Yin 等 · Nature Communications · 2026",
         "figure": "Fig. 2i · 本地 PDF 第 5 页",
-        "doi": "10.1038/s41467-026-78920-z",
+        "sourceId": "paper-yin",
         "question": "在同一个结肠炎模型条件下，野生型与 Prmt6 缺失小鼠的血清 IL-1β 水平是否相同？",
         "read": "看图 2i 右边 DSS 条件下的两组，再看纵轴 pg/mL。Prmt6 缺失组的血清 IL-1β 更高。原图还画出了各个样本点。",
         "takeaway": "ELISA 给的是血清中目标蛋白的浓度。要找这个信号来自哪些细胞，还要结合组织或细胞层面的证据。",
@@ -868,7 +882,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         "title": "用荧光通道定位结肠里的 F4/80 信号",
         "reference": "Yin 等 · Nature Communications · 2026",
         "figure": "Fig. 2h · 本地 PDF 第 5 页",
-        "doi": "10.1038/s41467-026-78920-z",
+        "sourceId": "paper-yin",
         "question": "在同一篇结肠炎研究里，巨噬细胞标记信号在组织的哪些位置？",
         "read": "先用蓝色 DAPI 找细胞核，再看红色 F4/80 信号的分布。图中给出了野生型与 Prmt6 缺失、对照与 DSS 的不同组合，比例尺是 200 μm。",
         "takeaway": "合并通道有助于定位 F4/80 阳性信号。代表性图像展示空间分布，比较细胞数量还需要用一致规则对视野计数。",
@@ -1113,7 +1127,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       get("paper-takeaway").textContent = paper.takeaway;
       get("paper-caption").textContent = paper.graphic.caption;
       const link = get("paper-source");
-      link.href = "https://doi.org/" + paper.doi;
+      link.href = get(paper.sourceId).href;
       link.textContent = "打开论文 ↗";
       link.setAttribute("aria-label", "打开论文，查看 " + paper.figure.split(" · ")[0]);
       renderPaperGraphic(paper.graphic);
