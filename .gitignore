@@ -1,0 +1,4 @@
+/assets/local-figures/
+*.pdf
+.DS_Store
+Thumbs.db
