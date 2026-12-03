@@ -1,10 +1,10 @@
 # 生物实验技术合集
 
-一个用滑块、示意图和论文案例讲解常见生物实验技术的中文网页。内容包括 PCR、凝胶电泳、RT-qPCR、Western blot、ELISA 和荧光显微镜。
+一个用滑块、示意图和论文案例讲解生物湿实验技术的中文网页。[技术总表](index.html#methods)收录从目录文献中核实的 104 项方法，按确认使用的去重论文篇数排序，其中 12 项配有互动案例。[文献湿实验索引](index.html#literature)可按论文反查方法与读图线索。
 
 ## 本地使用
 
-下载并解压完整的 ZIP，再用浏览器打开项目根目录的 `index.html`。六个案例的论文图和互动示意都可离线查看，打开论文原文需要联网。选择一种技术后，可以先用滑块观察信号变化，再看对应的文献案例。点击论文图版可放大，展开「读图示意」可对照讲解。[下载 ZIP](https://github.com/aw2222222222/bio-lab-techniques/archive/refs/heads/main.zip) · [网页入口](index.html)
+下载并解压完整的 ZIP，再用浏览器打开项目根目录的 `index.html`。论文图、互动示意、技术总表和文献索引均可离线查看，打开论文原文需要联网。选择一种技术后，可以先用滑块观察信号变化，再看对应的文献案例。点击论文图版可放大，展开「读图示意」可对照讲解。[下载 ZIP](https://github.com/aw2222222222/bio-lab-techniques/archive/refs/heads/main.zip) · [网页入口](index.html)
 
 ## 免责声明
 
@@ -13,7 +13,7 @@
 ## 文件与发布
 
 - `index.html` 包含页面和离线字体。
-- `assets/figures/` 包含网页使用的六张论文图。目录与网页一同解压，图版通过相对路径加载。
+- `assets/figures/` 包含网页使用的 12 张论文图。目录与网页一同解压，图版通过相对路径加载。
 - [项目维护说明](bioLab_readme.md) 记录了新增案例、离线验收、GitHub 发布及 Codex 接续的方法。
 
 如果以后用 GitHub Pages，可将 `index.html` 与 `assets/figures/` 放在发布根目录。第三方图版和内嵌字体沿用各自的许可。带有 NC 条款的图版用于本项目的非商业教学。
@@ -30,3 +30,9 @@
 | Western blot | [Fig. 1B](assets/figures/fig1b-western-blot.png) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | [Zhang 等，Nucleic Acids Research，2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12038396/) |
 | ELISA | [Fig. 2i](assets/figures/fig2i-elisa.png) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) | [Yin 等，Nature Communications，2026](https://doi.org/10.1038/s41467-026-78920-z) |
 | 荧光显微镜 | [Fig. 2h](assets/figures/fig2h-fluorescence.png) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) | [Yin 等，Nature Communications，2026](https://doi.org/10.1038/s41467-026-78920-z) |
+| ATAC-seq | [Fig. 3b](assets/figures/fig3b-atac-seq.png) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Godfrey 等，Nature Communications，2019](https://doi.org/10.1038/s41467-019-10844-3) |
+| ChIP-seq | [Fig. 2b](assets/figures/fig2b-chip-seq.png) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Godfrey 等，Nature Communications，2019](https://doi.org/10.1038/s41467-019-10844-3) |
+| CUT&Tag | [Fig. 2a](assets/figures/fig2a-cut-and-tag.png) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Kaya-Okur 等，Nature Communications，2019](https://doi.org/10.1038/s41467-019-09982-5) |
+| 免疫共沉淀 | [Fig. 4J](assets/figures/fig4j-co-ip.png) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Li 等，Theranostics，2024](https://doi.org/10.7150/thno.101575) |
+| 流式细胞术 | [Fig. 4Q](assets/figures/fig4q-flow-cytometry.png) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Hou 等，Theranostics，2025](https://doi.org/10.7150/thno.104713) |
+| MeRIP-qPCR | [Fig. 3I](assets/figures/fig3i-merip-qpcr.png) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Hou 等，Theranostics，2025](https://doi.org/10.7150/thno.104713) |
